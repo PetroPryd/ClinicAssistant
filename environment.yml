@@ -5,6 +5,8 @@ dependencies:
   - python=3.12
   - pip
   - pip:
-      - psycopg[binary]   # PostgreSQL driver (psycopg 3)
+      - psycopg[binary]          # PostgreSQL driver (psycopg 3)
+      - pgvector                 # lets psycopg send/receive vectors (numpy arrays)
       - python-dotenv
+      - sentence-transformers    # embedding models (installs PyTorch)
       - pytest
