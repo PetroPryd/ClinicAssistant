@@ -1,0 +1,11 @@
+.env
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+.ipynb_checkpoints/
+
+.vscode/
+Thumbs.db

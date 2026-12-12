@@ -1,0 +1,10 @@
+name: clinic-assistant
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - psycopg[binary]   # PostgreSQL driver (psycopg 3)
+      - python-dotenv
+      - pytest
