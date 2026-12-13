@@ -12,4 +12,5 @@ dependencies:
       - anthropic
       - fastapi                  # web framework for the /ask endpoint
       - uvicorn[standard]        # server that runs the FastAPI app
+      - tzdata                   # time zone database (Windows has none for Python)
       - pytest

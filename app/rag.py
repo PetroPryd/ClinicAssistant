@@ -1,20 +1,27 @@
-"""Retrieval-augmented generation: find relevant chunks, let Claude answer only from them."""
+"""Retrieval-augmented generation with one tool: find relevant chunks, let Claude answer
+only from them, and let it check free appointment slots when the patient asks."""
 import re
 from dataclasses import dataclass
+from datetime import date
 
-from app.llm import complete
+from app.llm import ToolCall, complete
 from app.retrieval import RetrievedChunk, search
+from app.tools import TOOLS, run_tool, today_in_clinic
 
-SYSTEM_PROMPT = """You are the patient assistant of Lipa Dental Studio, a dental clinic in Zagreb.
+SYSTEM_PROMPT_TEMPLATE = """You are the patient assistant of Lipa Dental Studio, a dental clinic in Zagreb.
+Today is {today} (clinic local time).
 
-You answer patient questions using ONLY the information inside <sources>.
+You answer patient questions using ONLY the information inside <sources> and the results of the
+check_availability tool.
 
 Rules:
-1. Use only facts stated in the sources. Never use outside knowledge, even if you know the answer.
-2. After every fact, cite the file it came from in square brackets, exactly as written in the
-   source's file attribute, for example: [06_cancellation_policy.md]
-3. If the sources do not contain the answer, reply with exactly this sentence, translated into the
-   language of the question, and with no citations:
+1. Use only facts stated in the sources or returned by the tool. Never use outside knowledge, even
+   if you know the answer.
+2. After every fact from the sources, cite the file it came from in square brackets, exactly as
+   written in the source's file attribute, for example: [06_cancellation_policy.md]
+   Facts from the tool need no citation.
+3. If neither the sources nor the tool contain the answer, reply with exactly this sentence,
+   translated into the language of the question, and with no citations:
    "I don't know. Please contact the clinic at +385 1 555 0101."
 4. If the question has several parts and the sources answer only some of them, answer those parts
    with citations and say that you don't know the rest. Do not add remarks about information the
@@ -23,6 +30,11 @@ Rules:
    are in English; translate the facts you use.
 6. Keep answers short: 1-4 sentences. Do not give medical diagnoses.
 7. Output only the answer meant for the patient, like a clinic receptionist would write it.
+8. When the patient asks about free appointment times, call check_availability. Turn dates like
+   "tomorrow" or "on Friday" into YYYY-MM-DD using today's date. If the patient did not say which
+   treatment they need, ask them first instead of guessing. If there are no free slots, say so
+   and suggest trying another day. You cannot book appointments; patients book on the clinic
+   website or by phone.
 
 The examples below show the expected format only. Always take the facts from the current <sources>.
 
@@ -47,9 +59,14 @@ CITATION_PATTERN = re.compile(r"\[([\w.-]+\.md)\]")
 @dataclass
 class RagAnswer:
     answer: str
-    sources: list[str]  # files cited in the answer that were really retrieved
-    refused: bool       # True when the answer has no valid citation
+    sources: list[str]          # files cited in the answer that were really retrieved
+    refused: bool               # True when the answer has no citation and used no tool
+    tool_calls: list[ToolCall]
     retrieved: list[RetrievedChunk]
+
+
+def build_system_prompt(today: date) -> str:
+    return SYSTEM_PROMPT_TEMPLATE.format(today=today.strftime("%A, %d %B %Y"))
 
 
 def format_sources(chunks: list[RetrievedChunk]) -> str:
@@ -72,7 +89,16 @@ def extract_citations(answer: str, allowed: set[str]) -> list[str]:
 
 def answer_question(question: str, k: int = 5) -> RagAnswer:
     chunks = search(question, k=k)
+    system = build_system_prompt(today_in_clinic())
     user_message = f"{format_sources(chunks)}\n\n<question>\n{question}\n</question>"
-    answer = complete(SYSTEM_PROMPT, user_message)
-    sources = extract_citations(answer, allowed={c.source for c in chunks})
-    return RagAnswer(answer=answer, sources=sources, refused=not sources, retrieved=chunks)
+
+    result = complete(system, user_message, tools=TOOLS, run_tool=run_tool)
+
+    sources = extract_citations(result.text, allowed={c.source for c in chunks})
+    return RagAnswer(
+        answer=result.text,
+        sources=sources,
+        refused=not sources and not result.tool_calls,
+        tool_calls=result.tool_calls,
+        retrieved=chunks,
+    )
