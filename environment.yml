@@ -9,4 +9,7 @@ dependencies:
       - pgvector                 # lets psycopg send/receive vectors (numpy arrays)
       - python-dotenv
       - sentence-transformers    # embedding models (installs PyTorch)
+      - anthropic
+      - fastapi                  # web framework for the /ask endpoint
+      - uvicorn[standard]        # server that runs the FastAPI app
       - pytest

@@ -10,6 +10,9 @@ DOCS_DIR = PROJECT_ROOT / "clinic_docs"
 
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "intfloat/multilingual-e5-base")
 
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-haiku-5-5")
+CLAUDE_EFFORT = os.getenv("CLAUDE_EFFORT", "medium")
+
 DB_CONNINFO = (
     f"host={os.getenv('POSTGRES_HOST', 'localhost')} "
     f"port={os.environ['POSTGRES_PORT']} "
