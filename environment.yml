@@ -5,12 +5,13 @@ dependencies:
   - python=3.12
   - pip
   - pip:
-      - psycopg[binary]          # PostgreSQL driver (psycopg 3)
-      - pgvector                 # lets psycopg send/receive vectors (numpy arrays)
+      - psycopg[binary]            # PostgreSQL driver (psycopg 3)
+      - pgvector                   # lets psycopg send/receive vectors (numpy arrays)
       - python-dotenv
-      - sentence-transformers    # embedding models (installs PyTorch)
+      - sentence-transformers      # embedding models (installs PyTorch)
       - anthropic
-      - fastapi                  # web framework for the /ask endpoint
-      - uvicorn[standard]        # server that runs the FastAPI app
-      - tzdata                   # time zone database (Windows has none for Python)
+      - fastapi                    # web framework for the /ask endpoint
+      - uvicorn[standard]          # server that runs the FastAPI app
+      - tzdata                     # time zone database (Windows has none for Python)
+      - lingua-language-detector   # detects the answer language in the evaluation
       - pytest

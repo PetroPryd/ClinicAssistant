@@ -1,0 +1,194 @@
+{
+  "label": "fixed-40",
+  "timestamp": "20261213_132942",
+  "config": {
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "claude_model": null,
+    "claude_effort": null,
+    "k": 5
+  },
+  "summary": {
+    "Retrieval hit@1": "19/19 (100%)",
+    "Retrieval hit@5": "19/19 (100%)"
+  },
+  "rows": [
+    {
+      "id": "a01",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "04_dentists.md",
+        "09_children.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a02",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "06_cancellation_policy.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a03",
+      "retrieved_files": [
+        "03_services_and_prices.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a04",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "01_clinic_overview.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a05",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "04_dentists.md",
+        "05_booking.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a06",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "01_clinic_overview.md",
+        "07_insurance_and_payment.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a07",
+      "retrieved_files": [
+        "04_dentists.md",
+        "08_treatment_preparation.md",
+        "03_services_and_prices.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a08",
+      "retrieved_files": [
+        "04_dentists.md",
+        "02_opening_hours.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a09",
+      "retrieved_files": [
+        "05_booking.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a10",
+      "retrieved_files": [
+        "05_booking.md",
+        "08_treatment_preparation.md",
+        "09_children.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a11",
+      "retrieved_files": [
+        "05_booking.md",
+        "06_cancellation_policy.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a12",
+      "retrieved_files": [
+        "06_cancellation_policy.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a13",
+      "retrieved_files": [
+        "07_insurance_and_payment.md",
+        "02_opening_hours.md",
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a14",
+      "retrieved_files": [
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a15",
+      "retrieved_files": [
+        "09_children.md",
+        "03_services_and_prices.md",
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a16",
+      "retrieved_files": [
+        "01_clinic_overview.md",
+        "02_opening_hours.md",
+        "04_dentists.md",
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "a17",
+      "retrieved_files": [
+        "01_clinic_overview.md",
+        "05_booking.md",
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "m01",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "07_insurance_and_payment.md",
+        "08_treatment_preparation.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    },
+    {
+      "id": "m02",
+      "retrieved_files": [
+        "09_children.md",
+        "03_services_and_prices.md"
+      ],
+      "hit_at_1": true,
+      "hit_at_5": true
+    }
+  ]
+}

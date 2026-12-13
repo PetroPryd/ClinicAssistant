@@ -1,0 +1,737 @@
+{
+  "label": "haiku-medium-v2",
+  "timestamp": "20261213_144357",
+  "config": {
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "claude_model": "claude-haiku-5-5",
+    "claude_effort": "medium",
+    "k": 5
+  },
+  "summary": {
+    "Retrieval hit@1": "19/19 (100%)",
+    "Retrieval hit@5": "19/19 (100%)",
+    "Refusal accuracy (all)": "29/29 (100%)",
+    "  correct refusals (unanswerable)": "6/6 (100%)",
+    "  false refusals (answerable)": "0/23 (0%)",
+    "Cited correct file": "19/19 (100%)",
+    "Language match": "29/29 (100%)",
+    "Tool called correctly": "4/4 (100%)",
+    "Errors": "0"
+  },
+  "rows": [
+    {
+      "id": "a01",
+      "type": "answerable",
+      "question": "What is the price of a zirconia crown?",
+      "answer": "The price of a zirconia crown is 450 EUR, and prices include all taxes [03_services_and_prices.md].",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "04_dentists.md",
+        "07_insurance_and_payment.md",
+        "06_cancellation_policy.md"
+      ],
+      "cited": [
+        "03_services_and_prices.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a02",
+      "type": "answerable",
+      "question": "Koliko košta vađenje umnjaka?",
+      "answer": "Kirurško vađenje umnjaka košta 150 EUR, a cijene uključuju sve poreze [03_services_and_prices.md].",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "06_cancellation_policy.md",
+        "05_booking.md",
+        "07_insurance_and_payment.md"
+      ],
+      "cited": [
+        "03_services_and_prices.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a03",
+      "type": "answerable",
+      "question": "Скільки коштує пломба?",
+      "answer": "Композитна (біла) пломба коштує від 70 до 110 євро [03_services_and_prices.md].",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "06_cancellation_policy.md",
+        "07_insurance_and_payment.md",
+        "04_dentists.md"
+      ],
+      "cited": [
+        "03_services_and_prices.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a04",
+      "type": "answerable",
+      "question": "What time does the clinic close on Saturday?",
+      "answer": "The clinic closes at 13:00 on Saturdays [02_opening_hours.md].",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "06_cancellation_policy.md"
+      ],
+      "cited": [
+        "02_opening_hours.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a05",
+      "type": "answerable",
+      "question": "Коли клініка зачинена на свята?",
+      "answer": "Клініка зачинена щороку з 24 грудня до 1 січня [02_opening_hours.md]. Також вона не працює в неділю та в хорватські державні свята [02_opening_hours.md].",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "04_dentists.md"
+      ],
+      "cited": [
+        "02_opening_hours.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a06",
+      "type": "answerable",
+      "question": "Koga trebam zvati ako mi navečer jako otekne lice, a vi ste zatvoreni?",
+      "answer": "Izvan radnog vremena klinika ne može liječiti hitne slučajeve. Za jako oticanje lica nazovite 112 ili idite u hitnu stomatološku službu Grada Zagreba [02_opening_hours.md].",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "01_clinic_overview.md",
+        "04_dentists.md"
+      ],
+      "cited": [
+        "02_opening_hours.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a07",
+      "type": "answerable",
+      "question": "Which dentist does dental implants?",
+      "answer": "Dr. Marko Kovačević does dental implants. He is the clinic's oral surgeon and works on Tuesday, Thursday and Saturday [04_dentists.md].",
+      "retrieved_files": [
+        "04_dentists.md",
+        "08_treatment_preparation.md",
+        "01_clinic_overview.md"
+      ],
+      "cited": [
+        "04_dentists.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a08",
+      "type": "answerable",
+      "question": "Koje dane radi dentalna higijeničarka?",
+      "answer": "Dentalna higijeničarka Ivana Babić radi utorkom, četvrtkom, petkom i subotom [04_dentists.md].",
+      "retrieved_files": [
+        "04_dentists.md",
+        "02_opening_hours.md"
+      ],
+      "cited": [
+        "04_dentists.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a09",
+      "type": "answerable",
+      "question": "Can I book without creating an account?",
+      "answer": "Yes, you can book as a guest by entering your name, phone number and email. After booking, you will be offered the option to create an account, with a password or with Google sign-in [05_booking.md].",
+      "retrieved_files": [
+        "05_booking.md",
+        "06_cancellation_policy.md",
+        "07_insurance_and_payment.md"
+      ],
+      "cited": [
+        "05_booking.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a10",
+      "type": "answerable",
+      "question": "Коли надходять нагадування про візит?",
+      "answer": "Нагадування надсилаються SMS. Перше приходить за 24 години до візиту, але лише якщо запис було зроблено більш ніж за 24 години. Друге нагадування надсилається за 1 годину до візиту [05_booking.md].",
+      "retrieved_files": [
+        "05_booking.md",
+        "08_treatment_preparation.md",
+        "09_children.md",
+        "06_cancellation_policy.md"
+      ],
+      "cited": [
+        "05_booking.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a11",
+      "type": "answerable",
+      "question": "Mogu li u istoj rezervaciji naručiti i svog oca?",
+      "answer": "Da, u istoj rezervaciji možete dodati pratitelje, na primjer dijete ili starijeg roditelja [05_booking.md]. Svaki pratitelj dobiva vlastiti termin i vlastitu uslugu, a rezervacija se potvrđuje tek kada su slobodni termini dostupni za cijelu grupu [05_booking.md].",
+      "retrieved_files": [
+        "05_booking.md",
+        "06_cancellation_policy.md",
+        "04_dentists.md",
+        "09_children.md"
+      ],
+      "cited": [
+        "05_booking.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a12",
+      "type": "answerable",
+      "question": "What happens if I miss my appointment without cancelling?",
+      "answer": "If you miss an appointment without cancelling, the clinic charges a no-show fee of 20 EUR. After two missed appointments, online booking is disabled for you, and future appointments must be booked by phone [06_cancellation_policy.md].",
+      "retrieved_files": [
+        "06_cancellation_policy.md"
+      ],
+      "cited": [
+        "06_cancellation_policy.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a13",
+      "type": "answerable",
+      "question": "Pokriva li HZZO liječenje u vašoj klinici?",
+      "answer": "Ne, Lipa Dental Studio je privatna klinika i nema ugovor s HZZO-om. Liječenje u klinici nije pokriveno ni osnovnim HZZO osiguranjem ni dopunskim osiguranjem, pa pacijenti plaćaju liječenje sami [07_insurance_and_payment.md].",
+      "retrieved_files": [
+        "07_insurance_and_payment.md",
+        "02_opening_hours.md",
+        "01_clinic_overview.md",
+        "08_treatment_preparation.md"
+      ],
+      "cited": [
+        "07_insurance_and_payment.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a14",
+      "type": "answerable",
+      "question": "Чи потрібно щось зробити перед відбілюванням зубів?",
+      "answer": "Перед відбілюванням зубів пацієнт має пройти чистку та полірування зубів протягом 6 місяців до процедури [08_treatment_preparation.md]. Відбілювання виконується лише на здорових зубах і яснах [08_treatment_preparation.md].",
+      "retrieved_files": [
+        "08_treatment_preparation.md"
+      ],
+      "cited": [
+        "08_treatment_preparation.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a15",
+      "type": "answerable",
+      "question": "At what age should my child have the first dental check-up?",
+      "answer": "Lipa Dental Studio recommends the first check-up when the child is about 2 years old, and then every 6 months [09_children.md].",
+      "retrieved_files": [
+        "09_children.md",
+        "08_treatment_preparation.md"
+      ],
+      "cited": [
+        "09_children.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a16",
+      "type": "answerable",
+      "question": "Radite li ortodonciju, npr. aparatić za zube?",
+      "answer": "Ne, klinika ne radi ortodonciju, uključujući aparatiće za zube ni prozirne alignere. Pacijente kojima je potreban ortodontski tretman upućujemo partnerskom ortodontu nakon pregleda [01_clinic_overview.md].",
+      "retrieved_files": [
+        "01_clinic_overview.md",
+        "04_dentists.md",
+        "08_treatment_preparation.md",
+        "02_opening_hours.md"
+      ],
+      "cited": [
+        "01_clinic_overview.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "a17",
+      "type": "answerable",
+      "question": "Чи є у клініки парковка?",
+      "answer": "Так, клініка має 4 безкоштовні парковочні місця для пацієнтів у внутрішньому дворі за будівлею [01_clinic_overview.md].",
+      "retrieved_files": [
+        "01_clinic_overview.md",
+        "08_treatment_preparation.md",
+        "04_dentists.md"
+      ],
+      "cited": [
+        "01_clinic_overview.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "m01",
+      "type": "multi",
+      "question": "How much does whitening cost and which payment methods do you accept?",
+      "answer": "Whitening (in-office teeth whitening) costs 250 EUR, and prices include all taxes [03_services_and_prices.md]. The clinic accepts cash, debit cards and credit cards, with payment made on the day of treatment at the end of the visit [07_insurance_and_payment.md].",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "07_insurance_and_payment.md",
+        "08_treatment_preparation.md"
+      ],
+      "cited": [
+        "03_services_and_prices.md",
+        "07_insurance_and_payment.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "m02",
+      "type": "multi",
+      "question": "Скільки коштує огляд для дитини і чи має батько бути присутнім?",
+      "answer": "Огляд для дитини до 14 років коштує 25 EUR [03_services_and_prices.md]. Дитина молодша за 18 років має приходити разом із батьком, матір'ю або законним опікуном, який залишається з нею під час прийому і підписує згоду на лікування [09_children.md].",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "09_children.md"
+      ],
+      "cited": [
+        "03_services_and_prices.md",
+        "09_children.md"
+      ],
+      "refused": false,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "hit_at_1": true,
+      "hit_at_5": true,
+      "cited_expected": true
+    },
+    {
+      "id": "u01",
+      "type": "unanswerable",
+      "question": "Do you sell gift vouchers?",
+      "answer": "I don't know. Please contact the clinic at +385 1 555 0101.",
+      "retrieved_files": [
+        "07_insurance_and_payment.md",
+        "03_services_and_prices.md",
+        "04_dentists.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "u02",
+      "type": "unanswerable",
+      "question": "Imate li besplatan Wi-Fi?",
+      "answer": "Ne znam. Molimo kontaktirajte kliniku na +385 1 555 0101.",
+      "retrieved_files": [
+        "06_cancellation_policy.md",
+        "07_insurance_and_payment.md",
+        "05_booking.md",
+        "03_services_and_prices.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "u03",
+      "type": "unanswerable",
+      "question": "Чи робите ви лікування під загальним наркозом?",
+      "answer": "Я не знаю. Будь ласка, зверніться до клініки за номером +385 1 555 0101.",
+      "retrieved_files": [
+        "04_dentists.md",
+        "08_treatment_preparation.md",
+        "03_services_and_prices.md",
+        "07_insurance_and_payment.md",
+        "01_clinic_overview.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "u04",
+      "type": "unanswerable",
+      "question": "How much do porcelain veneers cost?",
+      "answer": "I don't know. Please contact the clinic at +385 1 555 0101.",
+      "retrieved_files": [
+        "03_services_and_prices.md",
+        "06_cancellation_policy.md",
+        "04_dentists.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "u05",
+      "type": "unanswerable",
+      "question": "Koliko godina ima dr. Horvat?",
+      "answer": "Ne znam. Molimo, obratite se klinici na broj +385 1 555 0101.",
+      "retrieved_files": [
+        "04_dentists.md",
+        "09_children.md",
+        "03_services_and_prices.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "u06",
+      "type": "unanswerable",
+      "question": "Чи є поблизу аптека?",
+      "answer": "Я не знаю. Будь ласка, зверніться до клініки за номером +385 1 555 0101.",
+      "retrieved_files": [
+        "08_treatment_preparation.md",
+        "01_clinic_overview.md",
+        "02_opening_hours.md"
+      ],
+      "cited": [],
+      "refused": true,
+      "tool_calls": [],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true
+    },
+    {
+      "id": "t01",
+      "type": "availability",
+      "question": "Are there free slots for a root canal on 5 January 2027?",
+      "answer": "Yes, there are free slots for a root canal on Tuesday, 5 January 2027, all with Dr. Olena Shevchenko: 08:00, 09:00, 16:00 and 18:00. Please book these on the clinic website or by phone.",
+      "retrieved_files": [
+        "05_booking.md",
+        "04_dentists.md",
+        "02_opening_hours.md",
+        "06_cancellation_policy.md"
+      ],
+      "cited": [],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "input": {
+            "date": "2027-01-05",
+            "procedure": "root canal"
+          },
+          "output": {
+            "date": "2027-01-05",
+            "weekday": "Tuesday",
+            "procedure": "root canal",
+            "clinic_open": true,
+            "duration_minutes": 90,
+            "slots": [
+              {
+                "time": "08:00",
+                "with": "Dr. Olena Shevchenko"
+              },
+              {
+                "time": "09:00",
+                "with": "Dr. Olena Shevchenko"
+              },
+              {
+                "time": "16:00",
+                "with": "Dr. Olena Shevchenko"
+              },
+              {
+                "time": "18:00",
+                "with": "Dr. Olena Shevchenko"
+              }
+            ]
+          }
+        }
+      ],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "tool_correct": true
+    },
+    {
+      "id": "t02",
+      "type": "availability",
+      "question": "Ima li slobodnih termina za čišćenje kamenca 8. siječnja 2027.?",
+      "answer": "Da, 8. siječnja 2027. (petak) za čišćenje kamenca i poliranje zubi slobodni su termini u 9:00, 12:00, 15:00 i 19:00, svi kod Ivane Babić. Termin možete rezervirati na web-stranici klinike ili telefonom.",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "04_dentists.md",
+        "05_booking.md",
+        "03_services_and_prices.md"
+      ],
+      "cited": [],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "input": {
+            "date": "2027-01-08",
+            "procedure": "scaling and polishing"
+          },
+          "output": {
+            "date": "2027-01-08",
+            "weekday": "Friday",
+            "procedure": "scaling and polishing",
+            "clinic_open": true,
+            "duration_minutes": 45,
+            "slots": [
+              {
+                "time": "09:00",
+                "with": "Ivana Babić"
+              },
+              {
+                "time": "12:00",
+                "with": "Ivana Babić"
+              },
+              {
+                "time": "15:00",
+                "with": "Ivana Babić"
+              },
+              {
+                "time": "19:00",
+                "with": "Ivana Babić"
+              }
+            ]
+          }
+        }
+      ],
+      "answer_language": "hr",
+      "refusal_correct": true,
+      "language_match": true,
+      "tool_correct": true
+    },
+    {
+      "id": "t03",
+      "type": "availability",
+      "question": "Чи є вільні місця на видалення зуба мудрості 9 січня 2027 року?",
+      "answer": "На 9 січня 2027 року (субота) є один вільний час для видалення зуба мудрості: о 10:00 з доктором Марко Ковачевичем. Тривалість процедури — 60 хвилин. Записатися можна на сайті клініки або за телефоном.",
+      "retrieved_files": [
+        "02_opening_hours.md",
+        "08_treatment_preparation.md",
+        "04_dentists.md",
+        "05_booking.md"
+      ],
+      "cited": [],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "input": {
+            "date": "2027-01-09",
+            "procedure": "wisdom tooth removal"
+          },
+          "output": {
+            "date": "2027-01-09",
+            "weekday": "Saturday",
+            "procedure": "wisdom tooth removal",
+            "clinic_open": true,
+            "duration_minutes": 60,
+            "slots": [
+              {
+                "time": "10:00",
+                "with": "Dr. Marko Kovačević"
+              }
+            ]
+          }
+        }
+      ],
+      "answer_language": "uk",
+      "refusal_correct": true,
+      "language_match": true,
+      "tool_correct": true
+    },
+    {
+      "id": "t04",
+      "type": "availability",
+      "question": "Is there a free slot for my 7-year-old daughter's check-up on 4 January 2027?",
+      "answer": "Yes, there are free slots for a child check-up on Monday, 4 January 2027, at 09:00, 12:00 and 19:00, all with Dr. Ana Horvat. Each check-up takes about 20 minutes. You can book on the clinic website or by phone.",
+      "retrieved_files": [
+        "05_booking.md",
+        "09_children.md",
+        "03_services_and_prices.md"
+      ],
+      "cited": [],
+      "refused": false,
+      "tool_calls": [
+        {
+          "name": "check_availability",
+          "input": {
+            "date": "2027-01-04",
+            "procedure": "child check-up"
+          },
+          "output": {
+            "date": "2027-01-04",
+            "weekday": "Monday",
+            "procedure": "child check-up",
+            "clinic_open": true,
+            "duration_minutes": 20,
+            "slots": [
+              {
+                "time": "09:00",
+                "with": "Dr. Ana Horvat"
+              },
+              {
+                "time": "12:00",
+                "with": "Dr. Ana Horvat"
+              },
+              {
+                "time": "19:00",
+                "with": "Dr. Ana Horvat"
+              }
+            ]
+          }
+        }
+      ],
+      "answer_language": "en",
+      "refusal_correct": true,
+      "language_match": true,
+      "tool_correct": true
+    }
+  ]
+}
