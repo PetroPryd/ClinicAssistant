@@ -15,3 +15,4 @@ dependencies:
       - tzdata                     # time zone database (Windows has none for Python)
       - lingua-language-detector   # detects the answer language in the evaluation
       - pytest
+      - httpx                      # needed by FastAPI's TestClient
