@@ -8,15 +8,23 @@ Companion project to [DentistClinic](https://github.com/PetroPryd/DentistClinic)
 
 ## Example
 
-```json
-POST /ask  {"question": "Чи можна оплатити лікування частинами?"}
+**Request:** `POST /ask`
 
+```json
+{"question": "Чи можна оплатити лікування частинами?"}
+```
+
+**Response** (shortened):
+
+```json
 {
   "answer": "Так, для планів лікування понад 500 EUR можна сплачувати частинами: до 12 безвідсоткових платежів кредитною карткою. Домовитися про розстрочку потрібно до початку лікування. [07_insurance_and_payment.md]",
   "sources": ["07_insurance_and_payment.md"],
   "refused": false,
   "tool_calls": [],
-  "retrieved": [{"source": "07_insurance_and_payment.md", "heading": "Paying in instalments", "distance": 0.207}, "..."]
+  "retrieved": [
+    {"source": "07_insurance_and_payment.md", "heading": "Paying in instalments", "distance": 0.207}
+  ]
 }
 ```
 
@@ -62,7 +70,7 @@ uvicorn app.main:app --reload --port 8000
 Open http://localhost:8000/docs and try `POST /ask`.
 
 ```bash
-pytest -v                                          # unit tests (no DB, no API calls)
+pytest -v                                          # 23 unit tests (no DB, no API calls)
 python -m evaluation.run_eval --retrieval-only     # retrieval metrics (free)
 python -m evaluation.run_eval --label my-run       # full evaluation (uses Claude)
 ```
@@ -73,16 +81,17 @@ python -m evaluation.run_eval --label my-run       # full evaluation (uses Claud
 
 ### Results (claude-haiku-5-5, effort medium, heading chunks, k=5)
 
-<!-- Replace with the table from your latest full run. -->
 | Metric | Result |
 |---|---|
 | Retrieval hit@1 | 19/19 (100%) |
 | Refusal accuracy | 29/29 (100%) |
 | – correct refusals (unanswerable) | 6/6 |
 | – false refusals (answerable) | 0/23 |
-| Cited correct file | 18/19 (95%) |
+| Cited correct file | 19/19 (100%) |
 | Language match | 29/29 (100%) |
 | Tool called correctly | 4/4 (100%) |
+
+The first full run scored 18/19 on citations: the evaluation exposed a fact duplicated in two documents (the child check-up price). After removing the duplicate, it reached 19/19. Every run is saved with its configuration in `evaluation/results/`.
 
 ### Chunking experiment (retrieval only)
 
@@ -128,4 +137,5 @@ clinic_docs/    the clinic's knowledge base (9 Markdown files)
 evaluation/     questions.json, run_eval.py, results/
 tests/          unit tests (pytest)
 db/init/        SQL run on first database start (enables pgvector)
+scripts/        check_db.py: checks the database connection and pgvector
 ```
